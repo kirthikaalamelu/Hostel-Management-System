@@ -78,23 +78,23 @@ Run the program:
 
 ### Main Menu
 
-![Main Menu](CPP-Console-Version/screenshots/main-menu.png)
+![Main Menu](screenshots/main-menu.png)
 
 ### Student Registration
 
-![Student Registration](CPP-Console-Version/screenshots/student-registration.png)
+![Student Registration](screenshots/student-registration.png)
 
 ### Student Login
 
-![Student Login](CPP-Console-Version/screenshots/student-login.png)
+![Student Login](screenshots/student-login.png)
 
 ### Room Allocation
 
-![Room Allocation](CPP-Console-Version/screenshots/room-allocation.png)
+![Room Allocation](screenshots/room-allocation.png)
 
 ### Display All Students
 
-![Display All Students](CPP-Console-Version/screenshots/display-all-students.png)
+![Display All Students](screenshots/display-all-students.png)
 
 ---
 
