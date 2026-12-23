@@ -114,6 +114,8 @@ A standalone Windows desktop application is also provided.
 
 ## 👩‍💻 Developer
 
+### Kirthika Alamelu N
+
 Developed as a self-initiated project to enhance Java programming skills and gain practical experience in GUI application development, data handling, and software packaging.
 
 
