@@ -102,4 +102,4 @@ Run the program:
 
 **Kirthika Alamelu N**
 
-Developed as a First-Year Engineering Project.
+Developed as a personal learning project to enhance my C++ programming skills and gain practical development experience.
