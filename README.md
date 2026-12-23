@@ -1,93 +1,52 @@
 # 🏨 Hostel Management System
 
-A Hostel Management System developed in **C++** using Object-Oriented Programming (OOP) concepts and File Handling. This project was created to practice C++ programming concepts such as classes, inheritance, file handling, and user authentication.
+A Hostel Management System developed to simplify hostel administration and student accommodation management. This project was developed in two versions, showcasing the evolution from a console-based application to a graphical desktop application.
 
----
+## 📌 Project Overview
 
-## Features
+The Hostel Management System provides functionalities for student registration, login, room allocation, room vacation, and student record management.
 
-- Student Registration (with password validation)
-- Student Login
-- Admin Registration
-- Admin Login
-- Automatic Room Allocation
-- Display All Students
-- Search Student by Registration Number
-- Vacate Room
-- Display Vacated Student Details
-- Student Logout
-- Admin Logout
+The project consists of two implementations:
 
----
+- **CPP Console Version:** A console-based implementation developed using C++.
+- **Java Swing GUI Version:** A graphical desktop application developed using Java Swing with a user-friendly interface.
 
-## Technologies Used
+## Project Background
+
+This is a personal project developed to strengthen my programming knowledge, explore application development, and gain practical hands-on experience.
+
+I started with a C++ console-based implementation and later developed a Java Swing graphical desktop version to improve usability and explore GUI development, file handling, and standalone application packaging.
+
+## 🚀 Project Versions
+
+### 1\. C++ Console Version
+
+The initial implementation of the Hostel Management System, developed as a console-based application.
+
+[View C++ Console Version](<./CPP-Console-Version>)
+
+### 2\. Java Swing GUI Version
+
+An enhanced graphical version of the system with separate student and admin functionalities, interactive GUI forms, and file-based data storage.
+
+[View Java Swing Version](<./Java-Swing-Version>)
+
+## 🎯 Project Objectives
+
+- Simplify hostel student record management.
+- Provide room allocation and room vacation functionalities.
+- Separate student and administrator operations.
+- Develop practical programming skills through a real-world application.
+- Explore the transition from console-based programming to GUI desktop application development.
+
+## 🛠️ Technologies Used
 
 - C++
-- Visual Studio Code
-- GCC (g++)
+- Java
+- Java Swing
+- Apache Maven
 - File Handling
 
----
+## 👩‍💻 Author
 
-## Concepts Used
-
-- Classes and Objects
-- Inheritance
-- Arrays
-- Functions
-- File Handling
-- Basic Authentication (Login System)
-
----
-
-## Project Structure
-
-```
-Hostel-Management-System
-│
-├── data
-│   ├── user.txt
-│   ├── Admin.txt
-│   ├── students.txt
-│   └── Vacatedstudentdetails.txt
-│
-├── main.cpp
-├── README.md
-└── .gitignore
-```
-
----
-
-## How to Run
-
-Compile the program:
-
-g++ main.cpp -o main
-
-Run the program:
-
-.\main
-
----
-
-## Screenshots
-
-### Main Menu
-![Main Menu](screenshots/main-menu.png)
-
-### Student Registration
-![Student Registration](screenshots/student-registration.png)
-
-### Student Login
-![Student Login](screenshots/student-login.png)
-
-### Room Allocation
-![Room Allocation](screenshots/room-allocation.png)
-
-### Display All Students
-![Display All Students](screenshots/display-all-students.png)
-## Author
-
-**Kirthika Alamelu N**
-
-Developed as a First-Year Engineering Project.
+Kirthika Alamelu N
