@@ -39,31 +39,31 @@ It uses Java Swing for the graphical interface and file handling for storing and
 ## 📸 Application Screenshots
 
 ### 1. Login Frame
-![Login Frame](screenshots/01-Login Frame.png)
+![Login Frame](screenshots/01-Login-Frame.png)
 
 ### 2. Student Portal
-![Student Portal](screenshots/02-Student Portal.png)
+![Student Portal](screenshots/02-Student-Portal.png)
 
 ### 3. Room Allocation
-![Room Allocation](screenshots/03-Room Allocation.png)
+![Room Allocation](screenshots/03-Room-Allocation.png)
 
 ### 4. Room Vacation
-![Room Vacation](screenshots/04-Room Vacation.png)
+![Room Vacation](screenshots/04-Room-Vacation.png)
 
 ### 5. Admin Dashboard
-![Admin Dashboard](screenshots/05-Admin Dashboard.png)
+![Admin Dashboard](screenshots/05-Admin-Dashboard.png)
 
 ### 6. Search Student
-![Search Student](screenshots/06-Search Student.png)
+![Search Student](screenshots/06-Search-Student.png)
 
 ### 7. Display All Students
-![Display All Students](screenshots/07-Display All Students.png)
+![Display All Students](screenshots/07-Display-All-Students.png)
 
 ### 8. Display Vacated Students
-![Display Vacated Students](screenshots/08-Display Vacated Students.png)
+![Display Vacated Students](screenshots/08-Display-Vacated-Students.png)
 
 ### 9. Forgot Password
-![Forgot Password](screenshots/09-Forgot Password.png)
+![Forgot Password](screenshots/09-Forgot-Password.png)
 
 ## 🛠️ Technologies Used
 
